@@ -1,0 +1,347 @@
+
+================================================================================
+IMAGE 1
+================================================================================
+
+### Description of the Figure:
+
+The figure is a flowchart that illustrates the process of converting PDF documents into structured data formats, specifically JSON, Markdown, HTML, and figures. The flowchart is divided into three main sections: PDF Pipeline, Simple Pipeline, and Enrich.
+
+#### PDF Pipeline:
+- **Input**: PDF file and images.
+- **Steps**:
+  1. **Parse PDF pages**: Convert PDF pages into a structured format.
+  2. **OCR (Optical Character Recognition)**: Extract text from images.
+  3. **Layout Analysis**: Analyze the layout of the document.
+  4. **Table Structure**: Identify and extract table structures.
+  5. **Assemble Document**: Combine all extracted elements into a structured document.
+
+#### Simple Pipeline:
+- **Input**: Markup formats like Markdown, HTML, AsciiDoc, docx, pptx, and xlsx.
+- **Steps**:
+  1. **Parse Markup Format**: Convert markup formats into a structured format.
+  2. **Assemble Document**: Combine all extracted elements into a structured document.
+
+#### Enrich:
+- **Steps**:
+  1. **Chunking for RAG**: Split the document into chunks suitable for Retrieval-Augmented Generation (RAG).
+  2. **Export JSON, Markdown, HTML, Figures**: Export the structured data in various formats.
+
+### Extracted Text:
+
+- **PDF Pipeline**:
+  - Parse PDF pages
+  - OCR
+  - Layout Analysis
+  - Table Structure
+  - Assemble Document
+
+- **Simple Pipeline**:
+  - Parse Markup Format
+  - Assemble Document
+
+- **Enrich**:
+  - Chunking for RAG
+  - Export JSON, Markdown, HTML, Figures
+
+### Analysis:
+
+#### PDF Pipeline:
+- The PDF Pipeline starts with a PDF file and images as input.
+- It processes these inputs through several steps to convert them into a structured format.
+- OCR is used to extract text from images.
+- Layout analysis helps in understanding the structure of the document.
+- Table structure extraction identifies and extracts tables.
+- Finally, all extracted elements are assembled into a structured document.
+
+#### Simple Pipeline:
+- This pipeline is designed for markup formats such as Markdown, HTML, AsciiDoc, docx, pptx, and xlsx.
+- It converts these markup formats into a structured format.
+- The structured document is then assembled.
+
+#### Enrich:
+- The Enrich section involves chunking the document into chunks suitable for RAG.
+- These chunks are then exported in various formats including JSON, Markdown, HTML, and figures.
+
+### Diagram Components and Relationships:
+
+- **PDF Pipeline**:
+  - **Parse PDF pages**: Input PDF file.
+  - **OCR**: Input images.
+  - **Layout Analysis**: Intermediate step.
+  - **Table Structure**: Intermediate step.
+  - **Assemble Document**: Output structured document.
+
+- **Simple Pipeline**:
+  - **Parse Markup Format**: Input markup formats.
+  - **Assemble Document**: Output structured document.
+
+- **Enrich**:
+  - **Chunking for RAG**: Intermediate step.
+  - **Export JSON, Markdown, HTML, Figures**: Output in various formats.
+
+### Conclusion:
+
+The flowchart effectively outlines the process of converting PDF documents into structured data formats using different pipelines. Each pipeline handles specific types of input and outputs structured documents or data in various formats. The Enrich section adds an additional step for chunking the document for RAG, enhancing the overall processing capabilities.
+
+
+================================================================================
+IMAGE 2
+================================================================================
+
+### Description of the Figure
+
+The provided image consists of two pie charts, each representing different categories of documents and their corresponding pages. The top chart shows the distribution of documents per category, while the bottom chart shows the distribution of pages per category.
+
+#### Top Chart: Documents per Category
+
+- **Categories**: Annual Reports, CCPdf (misc), Manuals, Patents, Science, Spec sheets, Law and Regulations
+- **Document Counts**:
+  - Annual Reports: 20
+  - CCPdf (misc): 39
+  - Manuals: 8
+  - Patents: 5
+  - Science: 9
+  - Spec sheets: 4
+  - Law and Regulations: 4
+
+#### Bottom Chart: Pages per Category
+
+- **Categories**: Annual Reports, CCPdf (misc), Manuals, Patents, Science, Spec sheets, Law and Regulations
+- **Page Counts**:
+  - Annual Reports: 1554
+  - CCPdf (misc): 1090
+  - Manuals: 989
+  - Patents: 151
+  - Science: 242
+  - Spec sheets: 68
+  - Law and Regulations: 4
+
+### Analysis
+
+#### Top Chart Analysis
+
+- **Annual Reports**: Represent 20% of the total documents.
+- **CCPdf (misc)**: Represents 39% of the total documents.
+- **Manuals**: Represent 8% of the total documents.
+- **Patents**: Represent 5% of the total documents.
+- **Science**: Represent 9% of the total documents.
+- **Spec sheets**: Represent 4% of the total documents.
+- **Law and Regulations**: Represent 4% of the total documents.
+
+#### Bottom Chart Analysis
+
+- **Annual Reports**: Represent 1554 pages out of a total of 1554 pages.
+- **CCPdf (misc)**: Represent 1090 pages out of a total of 1090 pages.
+- **Manuals**: Represent 989 pages out of a total of 989 pages.
+- **Patents**: Represent 151 pages out of a total of 151 pages.
+- **Science**: Represent 242 pages out of a total of 242 pages.
+- **Spec sheets**: Represent 68 pages out of a total of 68 pages.
+- **Law and Regulations**: Represent 4 pages out of a total of 4 pages.
+
+### Trends and Relationships
+
+- **Document Distribution**: The "CCPdf (misc)" category has the highest number of documents (39) and also the highest number of pages (1090).
+- **Pages per Document**: The "Annual Reports" category has the highest number of pages per document (1554 pages per document).
+- **Consistency in Page Distribution**: All categories except "Law and Regulations" have a consistent number of pages per document, indicating that the distribution of pages across different categories is relatively uniform.
+- **Lowest Categories**: "Law and Regulations" and "Spec sheets" have the lowest number of documents and pages respectively, suggesting they might be less frequently used or documented compared to other categories.
+
+### Conclusion
+
+The figures provide a clear breakdown of the distribution of documents and pages across different categories. The "CCPdf (misc)" category stands out as having both the most documents and pages, while "Law and Regulations" and "Spec sheets" are the least represented. This information can be useful for understanding the content and usage patterns within the dataset.
+
+
+================================================================================
+IMAGE 3
+================================================================================
+
+### Description of the Figure:
+
+The provided image is a scatter plot that compares the execution time (in seconds) of different operations across three different hardware platforms: x86 CPU, M3 Max, and L4 GPU. The x-axis represents the number of pages processed, while the y-axis represents the execution time in seconds.
+
+### Readable Text:
+
+- **x86 CPU**
+- **M3 Max**
+- **L4 GPU**
+
+### Analysis:
+
+#### 1. Axes:
+- **X-Axis:** Number of pages processed.
+- **Y-Axis:** Execution time in seconds.
+
+#### 2. Values:
+- The data points for each platform (x86 CPU, M3 Max, and L4 GPU) are plotted on the scatter plot.
+- Each point corresponds to a specific number of pages processed and its corresponding execution time.
+
+#### 3. Trends:
+- **x86 CPU:** The execution times vary significantly with the number of pages processed. Points are scattered across a wide range of execution times, indicating variability in performance.
+- **M3 Max:** Similar to x86 CPU, the M3 Max also shows a wide range of execution times, but the spread appears slightly narrower compared to x86 CPU.
+- **L4 GPU:** The L4 GPU data points are more concentrated around lower execution times compared to the other two platforms. This suggests that the GPU performs better in terms of execution time for the given number of pages processed.
+
+#### 4. Comparison:
+- The L4 GPU consistently shows lower execution times than both x86 CPU and M3 Max, indicating superior performance in terms of speed.
+- The x86 CPU and M3 Max show similar performance characteristics, with execution times increasing as the number of pages processed increases.
+
+### Conclusion:
+The scatter plot effectively demonstrates the performance differences between the x86 CPU, M3 Max, and L4 GPU when processing varying numbers of pages. The L4 GPU outperforms the other two platforms in terms of execution time, while the x86 CPU and M3 Max exhibit similar performance characteristics.
+
+
+================================================================================
+IMAGE 4
+================================================================================
+
+### Description of the Figure
+
+The provided figure consists of two main parts: a box plot on the left and a bar chart on the right. Both parts compare the performance of different processors (x86 CPU, M3 Max, L4 GPU) across various stages of a document processing pipeline.
+
+#### Left Part: Box Plot
+
+- **Axes**:
+  - The x-axis represents different stages of the document processing pipeline: "Pdf Parse," "OCR," "Layout," "Table Structure," and "Page Total."
+  - The y-axis represents the time in seconds per page.
+
+- **Data Points**:
+  - Each stage has three colored boxes representing different processors: orange for x86 CPU, green for M3 Max, and blue for L4 GPU.
+  - The boxes show the interquartile range (IQR), with the median line inside each box.
+  - Error bars indicate the standard deviation around the median.
+
+- **Trends**:
+  - For "Pdf Parse" and "OCR," the x86 CPU performs significantly faster than both the M3 Max and L4 GPU.
+  - "Layout" shows similar performance across all processors.
+  - "Table Structure" and "Page Total" also show similar performance across all processors but with more variability.
+
+#### Right Part: Bar Chart
+
+- **Axes**:
+  - The x-axis lists the same stages as the box plot: "Pdf Parse," "OCR," "Layout," "Table Structure," and "Page Total."
+  - The y-axis represents the time in seconds per page.
+
+- **Data Points**:
+  - Each stage has three colored bars representing different processors: orange for x86 CPU, green for M3 Max, and blue for L4 GPU.
+  - The bars show the average time per page for each processor.
+
+- **Trends**:
+  - "Pdf Parse" and "OCR" show that the x86 CPU is significantly faster than both the M3 Max and L4 GPU.
+  - "Layout" shows similar performance across all processors.
+  - "Table Structure" and "Page Total" also show similar performance across all processors but with more variability.
+
+### Summary
+
+The figure compares the performance of three processors (x86 CPU, M3 Max, L4 GPU) across five stages of a document processing pipeline. The x86 CPU consistently outperforms the other two processors in terms of speed, particularly in stages like "Pdf Parse" and "OCR." The M3 Max and L4 GPU perform similarly in most stages but with more variability. The bar chart provides a more detailed view of the average performance per stage, while the box plot highlights the distribution and variability of the data.
+
+
+================================================================================
+IMAGE 5
+================================================================================
+
+### Description of the Figure
+
+The provided image is a bar chart that compares the performance of three different processors: x86 CPU, M3 Max, and L4 GPU. The y-axis represents the "sec/page" (seconds per page), while the x-axis lists four different scenarios: "Docling," "Marker," "Mineru," and "Unstructured."
+
+### Readable Text
+
+- **x86 CPU**
+- **M3 Max**
+- **L4 GPU**
+
+### Analysis
+
+#### Axes
+- **Y-Axis:** Represents "sec/page" (seconds per page).
+- **X-Axis:** Lists four scenarios: "Docling," "Marker," "Mineru," and "Unstructured."
+
+#### Values
+- For "Docling":
+  - x86 CPU: Approximately 3 seconds per page.
+  - M3 Max: Approximately 1 second per page.
+  - L4 GPU: Approximately 0.5 seconds per page.
+  
+- For "Marker":
+  - x86 CPU: Approximately 17 seconds per page.
+  - M3 Max: Approximately 4 seconds per page.
+  - L4 GPU: Approximately 1 second per page.
+  
+- For "Mineru":
+  - x86 CPU: Approximately 3 seconds per page.
+  - M3 Max: Approximately 0.5 seconds per page.
+  - L4 GPU: Approximately 0.5 seconds per page.
+  
+- For "Unstructured":
+  - x86 CPU: Approximately 4 seconds per page.
+  - M3 Max: Approximately 3 seconds per page.
+  - L4 GPU: Approximately 4 seconds per page.
+
+#### Trends
+- The L4 GPU consistently shows the lowest "sec/page" values across all scenarios, indicating superior performance compared to both x86 CPU and M3 Max.
+- The x86 CPU generally performs better than the M3 Max in most scenarios but not as well as the L4 GPU.
+- The M3 Max performs better than the x86 CPU in some scenarios but worse in others, showing variability in performance relative to the other two processors.
+
+### Conclusion
+The L4 GPU demonstrates the best performance across all scenarios, followed by the x86 CPU and then the M3 Max. This suggests that the L4 GPU is the most efficient processor for the tasks tested, while the x86 CPU is a close second, and the M3 Max performs the worst.
+
+
+================================================================================
+IMAGE 6
+================================================================================
+
+### 1. Description of the Figure
+
+The figure is a network diagram or a mind map that illustrates various tools and technologies related to natural language processing (NLP) and machine learning. The central node is labeled "Docling," which appears to be a tool or platform. Surrounding the central node, there are several interconnected nodes with labels such as "InstructLab," "LlamaIndex," "LangChain," "spaCy," "Bee Agent Framework," and "DataPrepKit." Each of these nodes is connected to the central node by lines, indicating their relationships or dependencies.
+
+### 2. Readable Text
+
+- Docling
+- InstructLab
+- LlamaIndex
+- LangChain
+- spaCy
+- Bee Agent Framework
+- DataPrepKit
+
+### 3. Analysis if it were a Chart
+
+#### Explanation of Axes
+- **X-Axis:** Not applicable in this context as it is not a traditional chart with axes.
+- **Y-Axis:** Not applicable in this context as it is not a traditional chart with axes.
+
+#### Explanation of Values
+- The values are represented by the connections between nodes, indicating relationships or dependencies.
+
+#### Explanation of Trends
+- There are no explicit trends depicted in this figure. It primarily shows the interconnectedness of different tools and technologies around Docling.
+
+### 4. Analysis if it were a Diagram
+
+#### Explanation of Components
+- **Docling:** The central node representing the main tool or platform.
+- **InstructLab:** A tool for instruction-based learning.
+- **LlamaIndex:** A tool for indexing large language models.
+- **LangChain:** A tool for building conversational AI applications.
+- **spaCy:** A library for natural language processing.
+- **Bee Agent Framework:** A framework for creating agents.
+- **DataPrepKit:** A toolkit for data preparation.
+
+#### Explanation of Relationships
+- **Docling** is connected to multiple other nodes, indicating that these tools and technologies are either used with or depend on Docling.
+- The connections suggest a collaborative or integrative relationship among the tools, implying that they might be used together or in conjunction with each other.
+
+### 5. Analysis if it were a Table
+
+#### Extraction of Rows and Columns
+- **Rows:**
+  1. Docling
+  2. InstructLab
+  3. LlamaIndex
+  4. LangChain
+  5. spaCy
+  6. Bee Agent Framework
+  7. DataPrepKit
+
+- **Columns:**
+  1. Tool/Technology Name
+  2. Relationship to Docling (e.g., used with, depends on)
+
+This structured format helps in understanding the relationships and dependencies among the various tools and technologies depicted in the figure.
+
